@@ -1,0 +1,68 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+*.pyo
+*.pyd
+.env
+.venv/
+env/
+venv/
+.venv.bak/
+
+# ---- IDE & Editor ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# ---- Build & Packaging ----
+build/
+dist/
+*.egg-info/
+*.lock
+*.log
+
+# ---- Data ----
+data/raw/*
+!data/raw/.gitkeep      # raw 폴더는 남기되 안의 파일만 무시
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# ---- Model Artifacts ----
+deploy/*.onnx
+deploy/*.pt
+deploy/*.pth
+deploy/*.ckpt
+
+# ---- Experiments & Logs ----
+runs/
+logs/
+wandb/
+mlruns/
+*.csv
+*.jsonl
+
+# ---- Cache ----
+*.cache
+.cache/
+*.ipynb_checkpoints
+
+# ---- Test & Coverage ----
+.coverage
+htmlcov/
+pytest_cache/
+*.pytest_cache/
+
+# ---- Ruff / MyPy / PyTorch Compile Cache ----
+.mypy_cache/
+.ruff_cache/
+torch_compile_cache/
+
+# ---- Docker ----
+*.pid
+*.pid.lock
+
